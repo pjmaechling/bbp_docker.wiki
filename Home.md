@@ -16,5 +16,9 @@ Retrieve the bbp distribution to install:
 ==> Would you like to install the Central California region (14GB)?
 ==> Would you like to install the Mojave region (27GB)?
 ==> Would you like to install the Central Japan region (28GB)?
+
+## Docker instructions
+https://github.com/SCECcode/ucvm_docker/wiki
+
 ==> Would you like to install the Western Japan region (28GB)?
 </pre>
