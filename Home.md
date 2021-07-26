@@ -1,6 +1,13 @@
 Documenting the Build process for bbp docker:
-Use the python3 version of the bbp:
+(1) clone the bbp_docker 
+(2) clone the bbp python3
+(3) edit the irikura format.h files
+(4) edit the easy_install.sh to use local files and not re-download
 
+## Background
+This docker version of BBP will use the python3 version of the bbp:
+
+## Development on Mac
 On the host computer Mac, create and move to a working directory: /Users/maechlin/bbpdocker
 
 Retrieve the bbp distribution to install:
